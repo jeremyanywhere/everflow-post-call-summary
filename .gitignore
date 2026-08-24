@@ -1,0 +1,4 @@
+__pycache__/
+logs.txt
+credentials.json
+token.json

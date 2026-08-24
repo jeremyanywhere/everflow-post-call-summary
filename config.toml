@@ -1,0 +1,38 @@
+# Post Call Summary configuration.
+#
+# Lives at the tool root (alongside post-call-summary-mcp/ and venv/) so the
+# Winwaiv Control Panel's Config tab can read and rewrite it directly.
+#
+# [mcp_configuration].folder_path is where credentials_filename and
+# token_filename are looked up (credentials.json and token.json aren't kept
+# here, since this file lives in the control panel's tool root, not the
+# user's data directory). user_prompt_file is resolved against that same
+# ~/.config/post-call-summary-skill/ directory, but always there, since it
+# isn't part of [mcp_configuration].
+
+log_level = "info"
+_allow_dashboard = false
+
+[google_drive]
+
+meetings_folder_id = "11XESxjaH3K8rxVavWzC3ueSaWvpeM7Hx"
+max_file_matches = 10
+max_file_matches_tt = "How many of the last N files to consider when searching for a meeting transcript in Google Drive. Increase this if you are working with older transcripts"
+
+summary_tab_name = "Post Call Summary"
+email_tab_name = "Drafted Email"
+transcript_tab_name = "Transcript"
+
+[email]
+
+email_subject = "Follow-up: {meeting_title}"
+email_subject_tt = "The subject line of the email that will be drafted. {meeting_title} will be replaced with the title of the meeting, if available."
+open_gmail_after_draft = true
+
+[mcp_configuration]
+folder_path = "~/.config/post-call-summary-skill"
+credentials_filename = "credentials.json"
+token_filename = "token.json"
+
+[user_prompt]
+user_prompt_file = "user_prompt.md"
