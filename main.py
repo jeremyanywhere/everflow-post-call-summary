@@ -69,7 +69,8 @@ def _check_google_drive(config: dict[str, Any]) -> dict[str, str]:
         from googleapiclient.discovery import build
 
         drive_service = build("drive", "v3", credentials=creds, cache_discovery=False)
-        folder_id = files_module.parse_folder_id(str(config.get("meetings_folder_id", "root")))
+        folder_path = str(config.get("meetings_folder_path", "root"))
+        folder_id = files_module.parse_folder_id(folder_path)
 
         response = (
             drive_service.files()

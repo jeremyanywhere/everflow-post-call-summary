@@ -25,15 +25,6 @@ from load_config import load_config
 
 
 # ----------------------------------------------------------------------
-# Configuration
-# ----------------------------------------------------------------------
-
-GOOGLE_DRIVE_FOLDER = (
-    "https://drive.google.com/drive/folders/11XESxjaH3K8rxVavWzC3ueSaWvpeM7Hx"
-)
-
-
-# ----------------------------------------------------------------------
 # Helpers
 # ----------------------------------------------------------------------
 
@@ -103,8 +94,8 @@ def list_files(service: Any, folder_id: str) -> list[dict]:
 def main() -> int:
 
     try:
-        folder_id = parse_folder_id(GOOGLE_DRIVE_FOLDER)
         config = load_config()
+        folder_id = parse_folder_id(config["meetings_folder_path"])
 
         drive = build_google_service(
             api_name="drive",

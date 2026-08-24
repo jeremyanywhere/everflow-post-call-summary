@@ -15,7 +15,8 @@ _allow_dashboard = false
 
 [google_drive]
 
-meetings_folder_id = "11XESxjaH3K8rxVavWzC3ueSaWvpeM7Hx"
+meetings_folder_path = "https://drive.google.com/drive/folders/YOUR_GOOGLE_DRIVE_FOLDER_ID"
+meetings_folder_path_tt = "The URL of the Google Drive folder containing meeting transcripts."
 max_file_matches = 10
 max_file_matches_tt = "How many of the last N files to consider when searching for a meeting transcript in Google Drive. Increase this if you are working with older transcripts"
 

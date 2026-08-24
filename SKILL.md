@@ -58,7 +58,7 @@ Call `get_skill_settings` from the `post-call-summary` MCP server.
 
 Use the returned config as the source of truth for:
 
-- `meetings_folder_id`
+- `meetings_folder_path`
 - `transcript_tab_name`
 - `summary_tab_name`
 - `email_tab_name`
@@ -262,7 +262,7 @@ Do not display token contents, credential contents, access tokens, refresh token
 The settings file should include at least:
 
 ```toml
-meetings_folder_id = "YOUR_GOOGLE_DRIVE_FOLDER_ID"
+meetings_folder_path = "https://drive.google.com/drive/folders/YOUR_GOOGLE_DRIVE_FOLDER_ID"
 transcript_tab_name = "Transcript"
 summary_tab_name = "Post Call Summary"
 email_tab_name = "Drafted Email"

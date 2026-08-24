@@ -20,7 +20,7 @@ Desktop connects to directly. This allows Claude to make the decisions about how
 Edit `config.toml` in this directory (the Config tab does this for you).
 Key settings:
 
-- `meetings_folder_id` — the Google Drive folder the tool lists transcripts from.
+- `meetings_folder_path` — the Google Drive folder URL the tool lists transcripts from.
 - `summary_tab_name`, `email_tab_name`, `transcript_tab_name` — Google Doc tab names.
 - `open_gmail_after_draft` — whether to open Gmail after creating a draft.
 - `[mcp_configuration] folder_path` — the directory `credentials_filename` and

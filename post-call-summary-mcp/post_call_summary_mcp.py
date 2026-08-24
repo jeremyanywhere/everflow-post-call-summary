@@ -220,8 +220,8 @@ def list_meeting_files() -> dict[str, Any]:
     """
     config = _load_config()
 
-    folder_value = config["meetings_folder_id"]
-    folder_id = files_module.parse_folder_id(folder_value)
+    folder_path = config["meetings_folder_path"]
+    folder_id = files_module.parse_folder_id(folder_path)
     max_file_matches = int(config.get("max_file_matches", 1000))
 
     drive_service = _build_drive_service(config)
